@@ -272,17 +272,17 @@ const ValuationPage = () => {
 								
 								<Form.Select key="propertyType" className="mb-3 text-secondary" name="propertyType" value={formData.propertyType || ''} onChange={handleChange}>
 									<option value="">Loại bất động sản</option>
-									<option value="Residential">Residential</option>
-									<option value="Land">Land</option>
-									<option value="SingleFamilyResidence">SingleFamilyResidence</option>
-									<option value="Commercial">Commercial</option>
-									<option value="SingleFamily">SingleFamily</option>
-									<option value="Multifamily">Multifamily</option>
-									<option value="Townhouse">Townhouse</option>
-									<option value="ResidentialLease">ResidentialLease</option>
-									<option value="ResidentialIncome">ResidentialIncome</option>
-									<option value="MixedUse">MixedUse</option>
-									<option value="Other">Other</option>
+									<option value="Residential">Nhà ở</option>
+									<option value="Land">Đất nền</option>
+									<option value="SingleFamilyResidence">Nhà biệt lập</option>
+									<option value="Commercial">Thương mại</option>
+									<option value="SingleFamily">Nhà đơn lập</option>
+									<option value="Multifamily">Nhà đa hộ</option>
+									<option value="Townhouse">Nhà phố</option>
+									<option value="ResidentialLease">Nhà cho thuê</option>
+									<option value="ResidentialIncome">Nhà ở sinh lời</option>
+									<option value="MixedUse">Đa dụng</option>
+									<option value="Other">Khác</option>
 								</Form.Select>
 
 								{/* Diện tích & Thông số */}
@@ -354,29 +354,29 @@ const ValuationPage = () => {
 								
 								<Form.Select key="orientation" className="mb-3 text-secondary" name="orientation" value={formData.orientation || ''} onChange={handleChange}>
 									<option value="">Hướng</option>
-									<option value="Southeast">Southeast</option>
-									<option value="Southwest">Southwest</option>
-									<option value="Northwest">Northwest</option>
-									<option value="North">North</option>
-									<option value="East">East</option>
-									<option value="South">South</option>
+									<option value="Southeast">Đông Nam</option>
+									<option value="Southwest">Tây Nam</option>
+									<option value="Northwest">Tây Bắc</option>
+									<option value="North">Bắc</option>
+									<option value="East">Đông</option>
+									<option value="South">Nam</option>
 									<option value="NE">NE</option>
-									<option value="Northeast">Northeast</option>
-									<option value="West">West</option>
+									<option value="Northeast">Đông Bắc</option>
+									<option value="West">Tây</option>
 								</Form.Select>
 								
 								<Form.Select key="otherAmenities" className="mb-3 text-secondary" name="otherAmenities" value={formData.otherAmenities || ''} onChange={handleChange}>
 									<option value="">Tiện ích</option>
-									<option value="Balcony">Balcony</option>
-									<option value="Busy residential area">Busy residential area</option>
-									<option value="Cafe">Cafe</option>
+									<option value="Balcony">Ban công</option>
+									<option value="Busy residential area">Khu dân cư đông đúc</option>
+									<option value="Cafe">Quán cà phê</option>
 									<option value="Coopmart">Coopmart</option>
-									<option value="Furnished">Furnished</option>
-									<option value="Market">Market</option>
-									<option value="Near market">Near market</option>
-									<option value="Nearby schools">Nearby schools</option>
-									<option value="Sauna">Sauna</option>
-									<option value="School">School</option>
+									<option value="Furnished">Đầy đủ nội thất</option>
+									<option value="Market">Chợ</option>
+									<option value="Near market">Gần chợ</option>
+									<option value="School">Trường học</option>
+									<option value="Nearby schools">Gần trường học</option>
+									<option value="Sauna">Phòng xông hơi</option>
 								</Form.Select>
 
 								{/* Nút bấm dự đoán */}
